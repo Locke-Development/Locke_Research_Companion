@@ -16,3 +16,5 @@ except as permitted by applicable law or written agreement.
 # Locke Research Companion | Demo
 
 _Older edition. Private details have been removed from this revision._
+
+[![Watch the Locke Research Companion launch teaser](assets/research-companion-launch-poster.jpg)](assets/research-companion-launch-teaser.mp4)
