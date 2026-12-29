@@ -15,7 +15,7 @@ except as permitted by applicable law or written agreement.
 
 # Locke Research Companion
 
-_Older edition. Private details have been removed from this revision._
+[Release guide and comparison](RELEASE.md) · [Share feedback](https://github.com/Locke-Development/Locke_Research_Companion/discussions)
 
 **Legal research · Product overview**
 
@@ -48,6 +48,16 @@ Ask Locke helps organize an initial account of events. Structured Legal Research
 Review plain-language explanations of uploaded records, including scans. Build a chronology from those records and export the facts, unresolved issues and questions for counsel.
 
 The application stores uploads and extracted text in the case file. Public research providers receive the research question without the uploaded files. Requested analysis may send extracted text to a configured AI provider.
+
+## Pick the depth of research
+
+| Mode | Good starting point | What to check |
+|---|---|---|
+| Quick Research | Which issues should I look into? | Identify terms and missing facts |
+| Source-Backed Research | Which authority supports this answer? | Open the cited material and compare the passage |
+| Deep Research Reports | How do several questions fit together? | Separate supported conclusions from open questions |
+
+See the [mode guide](https://lockeresearchcompanion.com/modes). Jurisdiction options cover all 50 states, Washington, D.C., and federal law. Source coverage varies. A court selection alone cannot establish which authority controls a particular dispute.
 
 ## Software comparison
 
@@ -93,4 +103,23 @@ _These comparisons describe vendor documentation and illustrate what to evaluate
 
 ## Product documentation
 
+- [Mode selection](https://lockeresearchcompanion.com/modes)
+- [Case files](https://lockeresearchcompanion.com/case-file)
+- [Document handling](https://lockeresearchcompanion.com/privacy)
+- [Coverage and methodology](https://lockeresearchcompanion.com/methodology)
+- [Research modes](https://lockeresearchcompanion.com/source-backed)
+- [Launch video](https://locke-development.github.io/Locke_Research_Companion/assets/research-companion-launch-teaser.mp4)
+- [Citation handling](https://github.com/Locke-Development/Locke_Research_Companion/blob/main/CITATION-AND-SOURCES.md)
+- [Verification status](https://github.com/Locke-Development/Locke_Research_Companion/blob/main/VERIFICATION-AND-STATUS.md)
+- [Detailed comparison](https://github.com/Locke-Development/Locke_Research_Companion/blob/main/COMPARISON.md)
+- [Evaluation checklist](https://github.com/Locke-Development/Locke_Research_Companion/blob/main/FEATURE-MATRIX.md)
+
+This showcase covers the customer workflow. The application is proprietary.
+
+These examples illustrate product workflows. They do not provide legal advice.
+
 [Locke Development](https://lockedevelopment.com/) · [Business inquiries on LinkedIn](https://www.linkedin.com/in/randy-v-27b238178/)
+
+## Help improve Locke Research Companion
+
+**Which detail would you want at the top of a one-page summary for an attorney?** [Share your suggestion in Discussions](https://github.com/Locke-Development/Locke_Research_Companion/discussions) or [report a problem](https://github.com/Locke-Development/Locke_Research_Companion/issues). Describe the step, what you expected and what happened. Posts are public. Use fictional examples and leave out names, documents, account details and screenshots containing personal information.
